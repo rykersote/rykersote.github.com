@@ -1,1 +1,0 @@
-# rykersote.github.com
